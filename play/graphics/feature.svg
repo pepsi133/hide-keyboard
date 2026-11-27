@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<rect width="1024" height="500" fill="#202124"/>
+<g transform="translate(40,70) scale(3.6) translate(-18,-18)">
+<path d="M32,40 h44 a4,4 0 0 1 4,4 v20 a4,4 0 0 1 -4,4 h-44 a4,4 0 0 1 -4,-4 v-20 a4,4 0 0 1 4,-4 z" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M35,46h5v5h-5z M44,46h5v5h-5z M53,46h5v5h-5z M62,46h5v5h-5z M71,46h3v5h-3z M35,55h5v5h-5z M44,55h5v5h-5z M53,55h5v5h-5z M62,55h5v5h-5z M71,55h3v5h-3z M42,62h24v3h-24z" fill="#FFFFFF"/>
+<path d="M30,78 L78,30" fill="none" stroke="#F28B82" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="350" y="235" font-family="Lato, DejaVu Sans, sans-serif" font-weight="bold" font-size="84" fill="#FFFFFF">Hide Keyboard</text>
+<text x="353" y="300" font-family="Lato, DejaVu Sans, sans-serif" font-size="34" fill="#BDC1C6">A keyboard that is only a thin bar.</text>
+<text x="353" y="346" font-family="Lato, DejaVu Sans, sans-serif" font-size="34" fill="#BDC1C6">For dictation and stylus input.</text>
+</svg>

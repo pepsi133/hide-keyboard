@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hide Keyboard</string>
+    <string name="toggle_name">Hide Keyboard toggle</string>
+    <string name="service_summary">Switches between Hide Keyboard and your previous keyboard.</string>
+    <string name="service_description">Lets the Hide Keyboard icon switch keyboards. This service does not read the screen or what you type. It only calls the keyboard switch function.</string>
+    <string name="service_not_ready">Hide Keyboard toggle is starting. Try again.</string>
+</resources>
