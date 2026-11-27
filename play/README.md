@@ -6,13 +6,7 @@ Policy details change. Make sure of each requirement in the Play Console.
 
 ## Before the first upload
 
-1. **Select the application id.** It is permanent after the first upload. The manifest package is `dev.local.hidekeyboard`. Build the bundle with your own id, for example:
-
-   ```sh
-   APP_ID=io.github.example.hidekeyboard ./build.sh bundle
-   ```
-
-   A build with a different id is a different app for Android. A phone can have both installed, and each one needs its own keyboard and accessibility setup.
+1. **Application id.** The id is `eu.zeglen.hidekeyboard`, from the manifest. It is permanent after the first upload. A fork must use its own id: set `APP_ID` for the build, or change the package.
 2. **Use a strong keystore password.** The key that signs `app.aab` becomes the upload key. Set `KS_PASS`, and keep a backup of the keystore.
 3. **Publish the privacy policy at a public URL.** The file `PRIVACY.md` in the public repository is sufficient.
 

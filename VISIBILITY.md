@@ -1,1 +1,1 @@
-Repository visibility: may become public. The owner decided on 2026-11-27 to prepare this repository for publication. It has no remote yet.
+Repository visibility: public. github.com/pepsi133/hide-keyboard is a public repository (created with gh on 2026-11-27, by the owner's decision of that day).

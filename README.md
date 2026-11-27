@@ -52,7 +52,7 @@ The first build creates a signing key at `~/.android/hide-keyboard.jks`. Keep th
 
 ## How it works
 
-All code is in `src/dev/local/hidekeyboard/`.
+All code is in `src/eu/zeglen/hidekeyboard/`.
 
 | Class | Role |
 |---|---|

@@ -1,4 +1,4 @@
-package dev.local.hidekeyboard;
+package eu.zeglen.hidekeyboard;
 
 import android.content.Context;
 import android.inputmethodservice.InputMethodService;

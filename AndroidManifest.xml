@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="dev.local.hidekeyboard"
-    android:versionCode="13"
-    android:versionName="2.8">
+    package="eu.zeglen.hidekeyboard"
+    android:versionCode="14"
+    android:versionName="2.9">
 
     <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36" />
 
